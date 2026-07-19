@@ -1,0 +1,1705 @@
+{
+  "metadata": {
+    "tool": "VIMA mask-aware depth memory",
+    "input": "../../demo/mask_track_memory.json",
+    "run_dir": "runs/vima-hardhat",
+    "backend_requested": "depth-anything",
+    "backends_used": [
+      "depth_anything_hf"
+    ],
+    "hf_model": "depth-anything/Depth-Anything-V2-Small-hf",
+    "depth_semantics": "higher relative_closeness means closer to camera",
+    "banding": "near/mid/far is quantile-ranked per frame and per track; absolute_depth_band preserves fixed-threshold score bands",
+    "preview_video": "runs/vima-hardhat/depth_preview/depth_tracks.mp4"
+  },
+  "tracks": [
+    {
+      "track_id": "worker_01",
+      "label": "worker",
+      "first_frame": "frame_000001.jpg",
+      "last_frame": "frame_000002.jpg",
+      "time_start_s": 0.0,
+      "time_end_s": 10.0,
+      "frames_seen": 2,
+      "mean_mask_area_frac": 0.0111,
+      "mean_relative_closeness": 0.1886,
+      "absolute_depth_band": "far",
+      "depth_band": "far"
+    },
+    {
+      "track_id": "scaffold_01",
+      "label": "scaffold",
+      "first_frame": "frame_000001.jpg",
+      "last_frame": "frame_000001.jpg",
+      "time_start_s": 0.0,
+      "time_end_s": 0.0,
+      "frames_seen": 1,
+      "mean_mask_area_frac": 0.2094,
+      "mean_relative_closeness": 0.5949,
+      "absolute_depth_band": "mid",
+      "depth_band": "near"
+    },
+    {
+      "track_id": "scaffold_02",
+      "label": "scaffold",
+      "first_frame": "frame_000001.jpg",
+      "last_frame": "frame_000002.jpg",
+      "time_start_s": 0.0,
+      "time_end_s": 10.0,
+      "frames_seen": 2,
+      "mean_mask_area_frac": 0.0663,
+      "mean_relative_closeness": 0.238,
+      "absolute_depth_band": "far",
+      "depth_band": "far"
+    },
+    {
+      "track_id": "concrete_block_wall_01",
+      "label": "concrete block wall",
+      "first_frame": "frame_000001.jpg",
+      "last_frame": "frame_000002.jpg",
+      "time_start_s": 0.0,
+      "time_end_s": 10.0,
+      "frames_seen": 2,
+      "mean_mask_area_frac": 0.1832,
+      "mean_relative_closeness": 0.6317,
+      "absolute_depth_band": "mid",
+      "depth_band": "near"
+    },
+    {
+      "track_id": "guardrail_01",
+      "label": "guardrail",
+      "first_frame": "frame_000001.jpg",
+      "last_frame": "frame_000002.jpg",
+      "time_start_s": 0.0,
+      "time_end_s": 10.0,
+      "frames_seen": 2,
+      "mean_mask_area_frac": 0.0073,
+      "mean_relative_closeness": 0.119,
+      "absolute_depth_band": "far",
+      "depth_band": "far"
+    },
+    {
+      "track_id": "worker_02",
+      "label": "worker",
+      "first_frame": "frame_000002.jpg",
+      "last_frame": "frame_000003.jpg",
+      "time_start_s": 10.0,
+      "time_end_s": 20.0,
+      "frames_seen": 2,
+      "mean_mask_area_frac": 0.164,
+      "mean_relative_closeness": 0.5991,
+      "absolute_depth_band": "mid",
+      "depth_band": "near"
+    },
+    {
+      "track_id": "material_stack_01",
+      "label": "material stack",
+      "first_frame": "frame_000002.jpg",
+      "last_frame": "frame_000002.jpg",
+      "time_start_s": 10.0,
+      "time_end_s": 10.0,
+      "frames_seen": 1,
+      "mean_mask_area_frac": 0.0275,
+      "mean_relative_closeness": 0.3601,
+      "absolute_depth_band": "far",
+      "depth_band": "mid"
+    },
+    {
+      "track_id": "scaffold_03",
+      "label": "scaffold",
+      "first_frame": "frame_000003.jpg",
+      "last_frame": "frame_000004.jpg",
+      "time_start_s": 20.0,
+      "time_end_s": 30.0,
+      "frames_seen": 2,
+      "mean_mask_area_frac": 0.1804,
+      "mean_relative_closeness": 0.5738,
+      "absolute_depth_band": "mid",
+      "depth_band": "near"
+    },
+    {
+      "track_id": "material_stack_02",
+      "label": "material stack",
+      "first_frame": "frame_000003.jpg",
+      "last_frame": "frame_000003.jpg",
+      "time_start_s": 20.0,
+      "time_end_s": 20.0,
+      "frames_seen": 1,
+      "mean_mask_area_frac": 0.0442,
+      "mean_relative_closeness": 0.3378,
+      "absolute_depth_band": "far",
+      "depth_band": "mid"
+    },
+    {
+      "track_id": "guardrail_02",
+      "label": "guardrail",
+      "first_frame": "frame_000003.jpg",
+      "last_frame": "frame_000004.jpg",
+      "time_start_s": 20.0,
+      "time_end_s": 30.0,
+      "frames_seen": 2,
+      "mean_mask_area_frac": 0.0445,
+      "mean_relative_closeness": 0.1774,
+      "absolute_depth_band": "far",
+      "depth_band": "far"
+    },
+    {
+      "track_id": "worker_03",
+      "label": "worker",
+      "first_frame": "frame_000004.jpg",
+      "last_frame": "frame_000005.jpg",
+      "time_start_s": 30.0,
+      "time_end_s": 40.0,
+      "frames_seen": 2,
+      "mean_mask_area_frac": 0.0701,
+      "mean_relative_closeness": 0.7483,
+      "absolute_depth_band": "near",
+      "depth_band": "near"
+    },
+    {
+      "track_id": "material_stack_03",
+      "label": "material stack",
+      "first_frame": "frame_000004.jpg",
+      "last_frame": "frame_000004.jpg",
+      "time_start_s": 30.0,
+      "time_end_s": 30.0,
+      "frames_seen": 1,
+      "mean_mask_area_frac": 0.0784,
+      "mean_relative_closeness": 0.3265,
+      "absolute_depth_band": "far",
+      "depth_band": "mid"
+    },
+    {
+      "track_id": "guardrail_03",
+      "label": "guardrail",
+      "first_frame": "frame_000005.jpg",
+      "last_frame": "frame_000005.jpg",
+      "time_start_s": 40.0,
+      "time_end_s": 40.0,
+      "frames_seen": 1,
+      "mean_mask_area_frac": 0.085,
+      "mean_relative_closeness": 0.625,
+      "absolute_depth_band": "mid",
+      "depth_band": "near"
+    },
+    {
+      "track_id": "open_edge_01",
+      "label": "open edge",
+      "first_frame": "frame_000005.jpg",
+      "last_frame": "frame_000006.jpg",
+      "time_start_s": 40.0,
+      "time_end_s": 50.0,
+      "frames_seen": 2,
+      "mean_mask_area_frac": 0.1622,
+      "mean_relative_closeness": 0.3835,
+      "absolute_depth_band": "mid",
+      "depth_band": "mid"
+    },
+    {
+      "track_id": "worker_04",
+      "label": "worker",
+      "first_frame": "frame_000006.jpg",
+      "last_frame": "frame_000006.jpg",
+      "time_start_s": 50.0,
+      "time_end_s": 50.0,
+      "frames_seen": 1,
+      "mean_mask_area_frac": 0.0187,
+      "mean_relative_closeness": 0.8978,
+      "absolute_depth_band": "near",
+      "depth_band": "near"
+    },
+    {
+      "track_id": "material_stack_04",
+      "label": "material stack",
+      "first_frame": "frame_000006.jpg",
+      "last_frame": "frame_000006.jpg",
+      "time_start_s": 50.0,
+      "time_end_s": 50.0,
+      "frames_seen": 1,
+      "mean_mask_area_frac": 0.0246,
+      "mean_relative_closeness": 0.1172,
+      "absolute_depth_band": "far",
+      "depth_band": "far"
+    },
+    {
+      "track_id": "worker_05",
+      "label": "worker",
+      "first_frame": "frame_000007.jpg",
+      "last_frame": "frame_000007.jpg",
+      "time_start_s": 60.0,
+      "time_end_s": 60.0,
+      "frames_seen": 1,
+      "mean_mask_area_frac": 0.0293,
+      "mean_relative_closeness": 0.4092,
+      "absolute_depth_band": "mid",
+      "depth_band": "mid"
+    },
+    {
+      "track_id": "scaffold_04",
+      "label": "scaffold",
+      "first_frame": "frame_000007.jpg",
+      "last_frame": "frame_000007.jpg",
+      "time_start_s": 60.0,
+      "time_end_s": 60.0,
+      "frames_seen": 1,
+      "mean_mask_area_frac": 0.1922,
+      "mean_relative_closeness": 0.4245,
+      "absolute_depth_band": "mid",
+      "depth_band": "mid"
+    },
+    {
+      "track_id": "concrete_block_wall_02",
+      "label": "concrete block wall",
+      "first_frame": "frame_000007.jpg",
+      "last_frame": "frame_000010.jpg",
+      "time_start_s": 60.0,
+      "time_end_s": 90.0,
+      "frames_seen": 4,
+      "mean_mask_area_frac": 0.1343,
+      "mean_relative_closeness": 0.5194,
+      "absolute_depth_band": "mid",
+      "depth_band": "near"
+    },
+    {
+      "track_id": "material_stack_05",
+      "label": "material stack",
+      "first_frame": "frame_000007.jpg",
+      "last_frame": "frame_000007.jpg",
+      "time_start_s": 60.0,
+      "time_end_s": 60.0,
+      "frames_seen": 1,
+      "mean_mask_area_frac": 0.0587,
+      "mean_relative_closeness": 0.4137,
+      "absolute_depth_band": "mid",
+      "depth_band": "mid"
+    },
+    {
+      "track_id": "guardrail_04",
+      "label": "guardrail",
+      "first_frame": "frame_000007.jpg",
+      "last_frame": "frame_000007.jpg",
+      "time_start_s": 60.0,
+      "time_end_s": 60.0,
+      "frames_seen": 1,
+      "mean_mask_area_frac": 0.0171,
+      "mean_relative_closeness": 0.3159,
+      "absolute_depth_band": "far",
+      "depth_band": "far"
+    },
+    {
+      "track_id": "worker_06",
+      "label": "worker",
+      "first_frame": "frame_000008.jpg",
+      "last_frame": "frame_000008.jpg",
+      "time_start_s": 70.0,
+      "time_end_s": 70.0,
+      "frames_seen": 1,
+      "mean_mask_area_frac": 0.0117,
+      "mean_relative_closeness": 0.35,
+      "absolute_depth_band": "far",
+      "depth_band": "mid"
+    },
+    {
+      "track_id": "scaffold_05",
+      "label": "scaffold",
+      "first_frame": "frame_000008.jpg",
+      "last_frame": "frame_000010.jpg",
+      "time_start_s": 70.0,
+      "time_end_s": 90.0,
+      "frames_seen": 3,
+      "mean_mask_area_frac": 0.3125,
+      "mean_relative_closeness": 0.4318,
+      "absolute_depth_band": "mid",
+      "depth_band": "near"
+    },
+    {
+      "track_id": "material_stack_06",
+      "label": "material stack",
+      "first_frame": "frame_000008.jpg",
+      "last_frame": "frame_000008.jpg",
+      "time_start_s": 70.0,
+      "time_end_s": 70.0,
+      "frames_seen": 1,
+      "mean_mask_area_frac": 0.0397,
+      "mean_relative_closeness": 0.4215,
+      "absolute_depth_band": "mid",
+      "depth_band": "mid"
+    },
+    {
+      "track_id": "worker_07",
+      "label": "worker",
+      "first_frame": "frame_000009.jpg",
+      "last_frame": "frame_000009.jpg",
+      "time_start_s": 80.0,
+      "time_end_s": 80.0,
+      "frames_seen": 1,
+      "mean_mask_area_frac": 0.0195,
+      "mean_relative_closeness": 0.2691,
+      "absolute_depth_band": "far",
+      "depth_band": "far"
+    },
+    {
+      "track_id": "scaffold_06",
+      "label": "scaffold",
+      "first_frame": "frame_000009.jpg",
+      "last_frame": "frame_000010.jpg",
+      "time_start_s": 80.0,
+      "time_end_s": 90.0,
+      "frames_seen": 2,
+      "mean_mask_area_frac": 0.0809,
+      "mean_relative_closeness": 0.3182,
+      "absolute_depth_band": "far",
+      "depth_band": "mid"
+    },
+    {
+      "track_id": "guardrail_05",
+      "label": "guardrail",
+      "first_frame": "frame_000009.jpg",
+      "last_frame": "frame_000009.jpg",
+      "time_start_s": 80.0,
+      "time_end_s": 80.0,
+      "frames_seen": 1,
+      "mean_mask_area_frac": 0.011,
+      "mean_relative_closeness": 0.1035,
+      "absolute_depth_band": "far",
+      "depth_band": "far"
+    },
+    {
+      "track_id": "worker_08",
+      "label": "worker",
+      "first_frame": "frame_000010.jpg",
+      "last_frame": "frame_000010.jpg",
+      "time_start_s": 90.0,
+      "time_end_s": 90.0,
+      "frames_seen": 1,
+      "mean_mask_area_frac": 0.1655,
+      "mean_relative_closeness": 0.6702,
+      "absolute_depth_band": "near",
+      "depth_band": "near"
+    },
+    {
+      "track_id": "worker_09",
+      "label": "worker",
+      "first_frame": "frame_000010.jpg",
+      "last_frame": "frame_000010.jpg",
+      "time_start_s": 90.0,
+      "time_end_s": 90.0,
+      "frames_seen": 1,
+      "mean_mask_area_frac": 0.0086,
+      "mean_relative_closeness": 0.2086,
+      "absolute_depth_band": "far",
+      "depth_band": "far"
+    },
+    {
+      "track_id": "guardrail_06",
+      "label": "guardrail",
+      "first_frame": "frame_000010.jpg",
+      "last_frame": "frame_000010.jpg",
+      "time_start_s": 90.0,
+      "time_end_s": 90.0,
+      "frames_seen": 1,
+      "mean_mask_area_frac": 0.0029,
+      "mean_relative_closeness": 0.21,
+      "absolute_depth_band": "far",
+      "depth_band": "far"
+    }
+  ],
+  "memory": [
+    {
+      "frame": "frame_000001.jpg",
+      "timestamp_s": 0.0,
+      "objects": [
+        {
+          "track_id": "worker_01",
+          "label": "worker",
+          "bbox_xyxy": [
+            270.5,
+            110.0,
+            395.5,
+            260.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000001_worker_01.png",
+          "mask_area_frac": 0.0116,
+          "centroid_norm": [
+            0.551,
+            0.462
+          ],
+          "depth": {
+            "relative_closeness": 0.2209,
+            "band": "mid",
+            "p10": 0.102,
+            "p90": 0.2773,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 4,
+            "absolute_band": "far"
+          }
+        },
+        {
+          "track_id": "scaffold_01",
+          "label": "scaffold",
+          "bbox_xyxy": [
+            0.0,
+            0.0,
+            170.0,
+            420.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000001_scaffold_01.png",
+          "mask_area_frac": 0.2094,
+          "centroid_norm": [
+            0.117,
+            0.464
+          ],
+          "depth": {
+            "relative_closeness": 0.5949,
+            "band": "near",
+            "p10": 0.2157,
+            "p90": 0.8706,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 1,
+            "absolute_band": "mid"
+          }
+        },
+        {
+          "track_id": "scaffold_02",
+          "label": "scaffold",
+          "bbox_xyxy": [
+            400.0,
+            0.0,
+            510.0,
+            260.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000001_scaffold_02.png",
+          "mask_area_frac": 0.07,
+          "centroid_norm": [
+            0.708,
+            0.269
+          ],
+          "depth": {
+            "relative_closeness": 0.3937,
+            "band": "mid",
+            "p10": 0.1333,
+            "p90": 0.5725,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 3,
+            "absolute_band": "mid"
+          }
+        },
+        {
+          "track_id": "concrete_block_wall_01",
+          "label": "concrete block wall",
+          "bbox_xyxy": [
+            55.0,
+            235.0,
+            595.0,
+            470.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000001_concrete_block_wall_01.png",
+          "mask_area_frac": 0.2465,
+          "centroid_norm": [
+            0.612,
+            0.771
+          ],
+          "depth": {
+            "relative_closeness": 0.5753,
+            "band": "near",
+            "p10": 0.3373,
+            "p90": 0.8706,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 2,
+            "absolute_band": "mid"
+          }
+        },
+        {
+          "track_id": "guardrail_01",
+          "label": "guardrail",
+          "bbox_xyxy": [
+            50.0,
+            222.0,
+            294.0,
+            264.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000001_guardrail_01.png",
+          "mask_area_frac": 0.0018,
+          "centroid_norm": [
+            0.146,
+            0.505
+          ],
+          "depth": {
+            "relative_closeness": 0.1546,
+            "band": "far",
+            "p10": 0.0941,
+            "p90": 0.298,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 5,
+            "absolute_band": "far"
+          }
+        }
+      ],
+      "relations": [
+        "worker_01_near_concrete_block_wall_01",
+        "worker_01_edge_context_guardrail_01"
+      ],
+      "depth_map_path": "runs/vima-hardhat/depth/frame_000001_depth.png",
+      "depth_order_closest_first": [
+        "scaffold_01",
+        "concrete_block_wall_01",
+        "scaffold_02",
+        "worker_01",
+        "guardrail_01"
+      ]
+    },
+    {
+      "frame": "frame_000002.jpg",
+      "timestamp_s": 10.0,
+      "objects": [
+        {
+          "track_id": "worker_01",
+          "label": "worker",
+          "bbox_xyxy": [
+            210.0,
+            142.0,
+            340.0,
+            292.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000002_worker_01.png",
+          "mask_area_frac": 0.0106,
+          "centroid_norm": [
+            0.489,
+            0.512
+          ],
+          "depth": {
+            "relative_closeness": 0.1563,
+            "band": "mid",
+            "p10": 0.0824,
+            "p90": 0.298,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 4,
+            "absolute_band": "far"
+          }
+        },
+        {
+          "track_id": "worker_02",
+          "label": "worker",
+          "bbox_xyxy": [
+            544.0,
+            56.0,
+            640.0,
+            381.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000002_worker_02.png",
+          "mask_area_frac": 0.0516,
+          "centroid_norm": [
+            0.947,
+            0.398
+          ],
+          "depth": {
+            "relative_closeness": 0.7608,
+            "band": "near",
+            "p10": 0.6941,
+            "p90": 0.8118,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 1,
+            "absolute_band": "near"
+          }
+        },
+        {
+          "track_id": "scaffold_02",
+          "label": "scaffold",
+          "bbox_xyxy": [
+            344.0,
+            0.0,
+            480.0,
+            315.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000002_scaffold_02.png",
+          "mask_area_frac": 0.0625,
+          "centroid_norm": [
+            0.659,
+            0.13
+          ],
+          "depth": {
+            "relative_closeness": 0.0824,
+            "band": "far",
+            "p10": 0.0824,
+            "p90": 0.0824,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 6,
+            "absolute_band": "far"
+          }
+        },
+        {
+          "track_id": "concrete_block_wall_01",
+          "label": "concrete block wall",
+          "bbox_xyxy": [
+            88.0,
+            230.0,
+            544.0,
+            430.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000002_concrete_block_wall_01.png",
+          "mask_area_frac": 0.1199,
+          "centroid_norm": [
+            0.525,
+            0.732
+          ],
+          "depth": {
+            "relative_closeness": 0.6881,
+            "band": "near",
+            "p10": 0.5059,
+            "p90": 0.851,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 2,
+            "absolute_band": "near"
+          }
+        },
+        {
+          "track_id": "material_stack_01",
+          "label": "material stack",
+          "bbox_xyxy": [
+            486.0,
+            206.0,
+            628.0,
+            306.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000002_material_stack_01.png",
+          "mask_area_frac": 0.0275,
+          "centroid_norm": [
+            0.854,
+            0.555
+          ],
+          "depth": {
+            "relative_closeness": 0.3601,
+            "band": "mid",
+            "p10": 0.2667,
+            "p90": 0.8,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 3,
+            "absolute_band": "far"
+          }
+        },
+        {
+          "track_id": "guardrail_01",
+          "label": "guardrail",
+          "bbox_xyxy": [
+            52.0,
+            240.0,
+            294.0,
+            282.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000002_guardrail_01.png",
+          "mask_area_frac": 0.0128,
+          "centroid_norm": [
+            0.182,
+            0.578
+          ],
+          "depth": {
+            "relative_closeness": 0.0833,
+            "band": "far",
+            "p10": 0.0824,
+            "p90": 0.0824,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 5,
+            "absolute_band": "far"
+          }
+        }
+      ],
+      "relations": [
+        "worker_01_near_concrete_block_wall_01",
+        "worker_02_near_concrete_block_wall_01",
+        "worker_01_edge_context_guardrail_01"
+      ],
+      "depth_map_path": "runs/vima-hardhat/depth/frame_000002_depth.png",
+      "depth_order_closest_first": [
+        "worker_02",
+        "concrete_block_wall_01",
+        "material_stack_01",
+        "worker_01",
+        "guardrail_01",
+        "scaffold_02"
+      ]
+    },
+    {
+      "frame": "frame_000003.jpg",
+      "timestamp_s": 20.0,
+      "objects": [
+        {
+          "track_id": "worker_02",
+          "label": "worker",
+          "bbox_xyxy": [
+            414.0,
+            30.0,
+            640.0,
+            480.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000003_worker_02.png",
+          "mask_area_frac": 0.2764,
+          "centroid_norm": [
+            0.834,
+            0.557
+          ],
+          "depth": {
+            "relative_closeness": 0.4373,
+            "band": "near",
+            "p10": 0.1333,
+            "p90": 0.5608,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 1,
+            "absolute_band": "mid"
+          }
+        },
+        {
+          "track_id": "scaffold_03",
+          "label": "scaffold",
+          "bbox_xyxy": [
+            504.0,
+            0.0,
+            640.0,
+            480.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000003_scaffold_03.png",
+          "mask_area_frac": 0.1564,
+          "centroid_norm": [
+            0.911,
+            0.523
+          ],
+          "depth": {
+            "relative_closeness": 0.3884,
+            "band": "near",
+            "p10": 0.0863,
+            "p90": 0.5529,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 2,
+            "absolute_band": "mid"
+          }
+        },
+        {
+          "track_id": "material_stack_02",
+          "label": "material stack",
+          "bbox_xyxy": [
+            127.0,
+            183.0,
+            343.0,
+            328.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000003_material_stack_02.png",
+          "mask_area_frac": 0.0442,
+          "centroid_norm": [
+            0.329,
+            0.525
+          ],
+          "depth": {
+            "relative_closeness": 0.3378,
+            "band": "mid",
+            "p10": 0.2627,
+            "p90": 0.4118,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 3,
+            "absolute_band": "far"
+          }
+        },
+        {
+          "track_id": "guardrail_02",
+          "label": "guardrail",
+          "bbox_xyxy": [
+            43.0,
+            182.0,
+            401.0,
+            244.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000003_guardrail_02.png",
+          "mask_area_frac": 0.0306,
+          "centroid_norm": [
+            0.333,
+            0.425
+          ],
+          "depth": {
+            "relative_closeness": 0.2372,
+            "band": "mid",
+            "p10": 0.1373,
+            "p90": 0.2902,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 4,
+            "absolute_band": "far"
+          }
+        }
+      ],
+      "relations": [],
+      "depth_map_path": "runs/vima-hardhat/depth/frame_000003_depth.png",
+      "depth_order_closest_first": [
+        "worker_02",
+        "scaffold_03",
+        "material_stack_02",
+        "guardrail_02"
+      ]
+    },
+    {
+      "frame": "frame_000004.jpg",
+      "timestamp_s": 30.0,
+      "objects": [
+        {
+          "track_id": "worker_03",
+          "label": "worker",
+          "bbox_xyxy": [
+            288.5,
+            154.0,
+            393.5,
+            380.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000004_worker_03.png",
+          "mask_area_frac": 0.0353,
+          "centroid_norm": [
+            0.514,
+            0.544
+          ],
+          "depth": {
+            "relative_closeness": 0.6377,
+            "band": "near",
+            "p10": 0.6118,
+            "p90": 0.6757,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 2,
+            "absolute_band": "mid"
+          }
+        },
+        {
+          "track_id": "scaffold_03",
+          "label": "scaffold",
+          "bbox_xyxy": [
+            380.5,
+            0.0,
+            565.5,
+            480.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000004_scaffold_03.png",
+          "mask_area_frac": 0.2043,
+          "centroid_norm": [
+            0.699,
+            0.518
+          ],
+          "depth": {
+            "relative_closeness": 0.7593,
+            "band": "near",
+            "p10": 0.6941,
+            "p90": 0.8824,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 1,
+            "absolute_band": "near"
+          }
+        },
+        {
+          "track_id": "material_stack_03",
+          "label": "material stack",
+          "bbox_xyxy": [
+            0.0,
+            254.0,
+            208.0,
+            418.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000004_material_stack_03.png",
+          "mask_area_frac": 0.0784,
+          "centroid_norm": [
+            0.138,
+            0.723
+          ],
+          "depth": {
+            "relative_closeness": 0.3265,
+            "band": "mid",
+            "p10": 0.1176,
+            "p90": 0.6118,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 3,
+            "absolute_band": "far"
+          }
+        },
+        {
+          "track_id": "guardrail_02",
+          "label": "guardrail",
+          "bbox_xyxy": [
+            0.0,
+            198.5,
+            356.0,
+            255.5
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000004_guardrail_02.png",
+          "mask_area_frac": 0.0584,
+          "centroid_norm": [
+            0.186,
+            0.48
+          ],
+          "depth": {
+            "relative_closeness": 0.1176,
+            "band": "mid",
+            "p10": 0.1176,
+            "p90": 0.1176,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 4,
+            "absolute_band": "far"
+          }
+        }
+      ],
+      "relations": [
+        "worker_03_edge_context_guardrail_02"
+      ],
+      "depth_map_path": "runs/vima-hardhat/depth/frame_000004_depth.png",
+      "depth_order_closest_first": [
+        "scaffold_03",
+        "worker_03",
+        "material_stack_03",
+        "guardrail_02"
+      ]
+    },
+    {
+      "frame": "frame_000005.jpg",
+      "timestamp_s": 40.0,
+      "objects": [
+        {
+          "track_id": "worker_03",
+          "label": "worker",
+          "bbox_xyxy": [
+            206.0,
+            173.0,
+            640.0,
+            343.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000005_worker_03.png",
+          "mask_area_frac": 0.1049,
+          "centroid_norm": [
+            0.765,
+            0.533
+          ],
+          "depth": {
+            "relative_closeness": 0.859,
+            "band": "near",
+            "p10": 0.7725,
+            "p90": 0.9608,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 1,
+            "absolute_band": "near"
+          }
+        },
+        {
+          "track_id": "guardrail_03",
+          "label": "guardrail",
+          "bbox_xyxy": [
+            0.0,
+            250.0,
+            640.0,
+            310.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000005_guardrail_03.png",
+          "mask_area_frac": 0.085,
+          "centroid_norm": [
+            0.606,
+            0.575
+          ],
+          "depth": {
+            "relative_closeness": 0.625,
+            "band": "mid",
+            "p10": 0.0784,
+            "p90": 0.9216,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 2,
+            "absolute_band": "mid"
+          }
+        },
+        {
+          "track_id": "open_edge_01",
+          "label": "open edge",
+          "bbox_xyxy": [
+            0.0,
+            270.0,
+            640.0,
+            385.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000005_open_edge_01.png",
+          "mask_area_frac": 0.1465,
+          "centroid_norm": [
+            0.472,
+            0.712
+          ],
+          "depth": {
+            "relative_closeness": 0.5515,
+            "band": "far",
+            "p10": 0.1451,
+            "p90": 0.8392,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 3,
+            "absolute_band": "mid"
+          }
+        }
+      ],
+      "relations": [
+        "worker_03_edge_context_guardrail_03",
+        "worker_03_edge_context_open_edge_01"
+      ],
+      "depth_map_path": "runs/vima-hardhat/depth/frame_000005_depth.png",
+      "depth_order_closest_first": [
+        "worker_03",
+        "guardrail_03",
+        "open_edge_01"
+      ]
+    },
+    {
+      "frame": "frame_000006.jpg",
+      "timestamp_s": 50.0,
+      "objects": [
+        {
+          "track_id": "worker_04",
+          "label": "worker",
+          "bbox_xyxy": [
+            583.0,
+            336.0,
+            640.0,
+            480.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000006_worker_04.png",
+          "mask_area_frac": 0.0187,
+          "centroid_norm": [
+            0.963,
+            0.871
+          ],
+          "depth": {
+            "relative_closeness": 0.8978,
+            "band": "near",
+            "p10": 0.7765,
+            "p90": 0.9882,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 1,
+            "absolute_band": "near"
+          }
+        },
+        {
+          "track_id": "material_stack_04",
+          "label": "material stack",
+          "bbox_xyxy": [
+            243.0,
+            290.0,
+            479.0,
+            393.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000006_material_stack_04.png",
+          "mask_area_frac": 0.0246,
+          "centroid_norm": [
+            0.575,
+            0.722
+          ],
+          "depth": {
+            "relative_closeness": 0.1172,
+            "band": "far",
+            "p10": 0.0549,
+            "p90": 0.1922,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 3,
+            "absolute_band": "far"
+          }
+        },
+        {
+          "track_id": "open_edge_01",
+          "label": "open edge",
+          "bbox_xyxy": [
+            0.0,
+            232.0,
+            640.0,
+            404.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000006_open_edge_01.png",
+          "mask_area_frac": 0.1778,
+          "centroid_norm": [
+            0.429,
+            0.679
+          ],
+          "depth": {
+            "relative_closeness": 0.2156,
+            "band": "mid",
+            "p10": 0.0275,
+            "p90": 0.4549,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 2,
+            "absolute_band": "far"
+          }
+        }
+      ],
+      "relations": [
+        "worker_04_edge_context_open_edge_01"
+      ],
+      "depth_map_path": "runs/vima-hardhat/depth/frame_000006_depth.png",
+      "depth_order_closest_first": [
+        "worker_04",
+        "open_edge_01",
+        "material_stack_04"
+      ]
+    },
+    {
+      "frame": "frame_000007.jpg",
+      "timestamp_s": 60.0,
+      "objects": [
+        {
+          "track_id": "worker_05",
+          "label": "worker",
+          "bbox_xyxy": [
+            201.0,
+            130.0,
+            303.0,
+            345.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000007_worker_05.png",
+          "mask_area_frac": 0.0293,
+          "centroid_norm": [
+            0.415,
+            0.498
+          ],
+          "depth": {
+            "relative_closeness": 0.4092,
+            "band": "mid",
+            "p10": 0.3529,
+            "p90": 0.4824,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 3,
+            "absolute_band": "mid"
+          }
+        },
+        {
+          "track_id": "scaffold_04",
+          "label": "scaffold",
+          "bbox_xyxy": [
+            339.0,
+            0.0,
+            537.0,
+            480.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000007_scaffold_04.png",
+          "mask_area_frac": 0.1922,
+          "centroid_norm": [
+            0.699,
+            0.544
+          ],
+          "depth": {
+            "relative_closeness": 0.4245,
+            "band": "near",
+            "p10": 0.149,
+            "p90": 0.5804,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 1,
+            "absolute_band": "mid"
+          }
+        },
+        {
+          "track_id": "concrete_block_wall_02",
+          "label": "concrete block wall",
+          "bbox_xyxy": [
+            491.0,
+            282.0,
+            640.0,
+            450.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000007_concrete_block_wall_02.png",
+          "mask_area_frac": 0.0613,
+          "centroid_norm": [
+            0.869,
+            0.834
+          ],
+          "depth": {
+            "relative_closeness": 0.3957,
+            "band": "mid",
+            "p10": 0.2549,
+            "p90": 0.5059,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 4,
+            "absolute_band": "mid"
+          }
+        },
+        {
+          "track_id": "material_stack_05",
+          "label": "material stack",
+          "bbox_xyxy": [
+            32.0,
+            192.0,
+            302.0,
+            316.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000007_material_stack_05.png",
+          "mask_area_frac": 0.0587,
+          "centroid_norm": [
+            0.149,
+            0.502
+          ],
+          "depth": {
+            "relative_closeness": 0.4137,
+            "band": "near",
+            "p10": 0.2706,
+            "p90": 0.5333,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 2,
+            "absolute_band": "mid"
+          }
+        },
+        {
+          "track_id": "guardrail_04",
+          "label": "guardrail",
+          "bbox_xyxy": [
+            30.0,
+            196.0,
+            345.0,
+            245.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000007_guardrail_04.png",
+          "mask_area_frac": 0.0171,
+          "centroid_norm": [
+            0.229,
+            0.464
+          ],
+          "depth": {
+            "relative_closeness": 0.3159,
+            "band": "far",
+            "p10": 0.2314,
+            "p90": 0.4824,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 5,
+            "absolute_band": "far"
+          }
+        }
+      ],
+      "relations": [
+        "worker_05_edge_context_guardrail_04"
+      ],
+      "depth_map_path": "runs/vima-hardhat/depth/frame_000007_depth.png",
+      "depth_order_closest_first": [
+        "scaffold_04",
+        "material_stack_05",
+        "worker_05",
+        "concrete_block_wall_02",
+        "guardrail_04"
+      ]
+    },
+    {
+      "frame": "frame_000008.jpg",
+      "timestamp_s": 70.0,
+      "objects": [
+        {
+          "track_id": "worker_06",
+          "label": "worker",
+          "bbox_xyxy": [
+            588.0,
+            133.5,
+            640.0,
+            279.5
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000008_worker_06.png",
+          "mask_area_frac": 0.0117,
+          "centroid_norm": [
+            0.976,
+            0.45
+          ],
+          "depth": {
+            "relative_closeness": 0.35,
+            "band": "mid",
+            "p10": 0.1176,
+            "p90": 0.6039,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 4,
+            "absolute_band": "far"
+          }
+        },
+        {
+          "track_id": "scaffold_05",
+          "label": "scaffold",
+          "bbox_xyxy": [
+            0.0,
+            0.0,
+            364.0,
+            480.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000008_scaffold_05.png",
+          "mask_area_frac": 0.4336,
+          "centroid_norm": [
+            0.285,
+            0.535
+          ],
+          "depth": {
+            "relative_closeness": 0.3541,
+            "band": "mid",
+            "p10": 0.1412,
+            "p90": 0.5373,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 3,
+            "absolute_band": "far"
+          }
+        },
+        {
+          "track_id": "concrete_block_wall_02",
+          "label": "concrete block wall",
+          "bbox_xyxy": [
+            478.0,
+            248.0,
+            640.0,
+            432.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000008_concrete_block_wall_02.png",
+          "mask_area_frac": 0.0544,
+          "centroid_norm": [
+            0.902,
+            0.698
+          ],
+          "depth": {
+            "relative_closeness": 0.4595,
+            "band": "near",
+            "p10": 0.2824,
+            "p90": 0.6118,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 1,
+            "absolute_band": "mid"
+          }
+        },
+        {
+          "track_id": "material_stack_06",
+          "label": "material stack",
+          "bbox_xyxy": [
+            252.0,
+            257.0,
+            456.0,
+            413.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000008_material_stack_06.png",
+          "mask_area_frac": 0.0397,
+          "centroid_norm": [
+            0.561,
+            0.697
+          ],
+          "depth": {
+            "relative_closeness": 0.4215,
+            "band": "near",
+            "p10": 0.2392,
+            "p90": 0.6078,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 2,
+            "absolute_band": "mid"
+          }
+        }
+      ],
+      "relations": [
+        "worker_06_near_concrete_block_wall_02"
+      ],
+      "depth_map_path": "runs/vima-hardhat/depth/frame_000008_depth.png",
+      "depth_order_closest_first": [
+        "concrete_block_wall_02",
+        "material_stack_06",
+        "scaffold_05",
+        "worker_06"
+      ]
+    },
+    {
+      "frame": "frame_000009.jpg",
+      "timestamp_s": 80.0,
+      "objects": [
+        {
+          "track_id": "worker_07",
+          "label": "worker",
+          "bbox_xyxy": [
+            297.0,
+            133.5,
+            392.0,
+            275.5
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000009_worker_07.png",
+          "mask_area_frac": 0.0195,
+          "centroid_norm": [
+            0.535,
+            0.493
+          ],
+          "depth": {
+            "relative_closeness": 0.2691,
+            "band": "mid",
+            "p10": 0.0902,
+            "p90": 0.3961,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 4,
+            "absolute_band": "far"
+          }
+        },
+        {
+          "track_id": "scaffold_05",
+          "label": "scaffold",
+          "bbox_xyxy": [
+            0.0,
+            0.0,
+            162.0,
+            480.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000009_scaffold_05.png",
+          "mask_area_frac": 0.2291,
+          "centroid_norm": [
+            0.118,
+            0.498
+          ],
+          "depth": {
+            "relative_closeness": 0.4886,
+            "band": "near",
+            "p10": 0.149,
+            "p90": 0.7961,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 2,
+            "absolute_band": "mid"
+          }
+        },
+        {
+          "track_id": "scaffold_06",
+          "label": "scaffold",
+          "bbox_xyxy": [
+            430.5,
+            0.0,
+            570.5,
+            208.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000009_scaffold_06.png",
+          "mask_area_frac": 0.0351,
+          "centroid_norm": [
+            0.728,
+            0.15
+          ],
+          "depth": {
+            "relative_closeness": 0.4085,
+            "band": "mid",
+            "p10": 0.3765,
+            "p90": 0.4667,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 3,
+            "absolute_band": "mid"
+          }
+        },
+        {
+          "track_id": "concrete_block_wall_02",
+          "label": "concrete block wall",
+          "bbox_xyxy": [
+            222.0,
+            231.5,
+            638.0,
+            458.5
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000009_concrete_block_wall_02.png",
+          "mask_area_frac": 0.2776,
+          "centroid_norm": [
+            0.677,
+            0.756
+          ],
+          "depth": {
+            "relative_closeness": 0.6472,
+            "band": "near",
+            "p10": 0.3137,
+            "p90": 0.902,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 1,
+            "absolute_band": "mid"
+          }
+        },
+        {
+          "track_id": "guardrail_05",
+          "label": "guardrail",
+          "bbox_xyxy": [
+            86.0,
+            209.0,
+            382.0,
+            257.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000009_guardrail_05.png",
+          "mask_area_frac": 0.011,
+          "centroid_norm": [
+            0.31,
+            0.459
+          ],
+          "depth": {
+            "relative_closeness": 0.1035,
+            "band": "far",
+            "p10": 0.0784,
+            "p90": 0.1478,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 5,
+            "absolute_band": "far"
+          }
+        }
+      ],
+      "relations": [
+        "worker_07_near_concrete_block_wall_02",
+        "worker_07_edge_context_guardrail_05"
+      ],
+      "depth_map_path": "runs/vima-hardhat/depth/frame_000009_depth.png",
+      "depth_order_closest_first": [
+        "concrete_block_wall_02",
+        "scaffold_05",
+        "scaffold_06",
+        "worker_07",
+        "guardrail_05"
+      ]
+    },
+    {
+      "frame": "frame_000010.jpg",
+      "timestamp_s": 90.0,
+      "objects": [
+        {
+          "track_id": "worker_08",
+          "label": "worker",
+          "bbox_xyxy": [
+            116.0,
+            60.0,
+            314.0,
+            480.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000010_worker_08.png",
+          "mask_area_frac": 0.1655,
+          "centroid_norm": [
+            0.361,
+            0.616
+          ],
+          "depth": {
+            "relative_closeness": 0.6702,
+            "band": "near",
+            "p10": 0.5765,
+            "p90": 0.7294,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 1,
+            "absolute_band": "near"
+          }
+        },
+        {
+          "track_id": "worker_09",
+          "label": "worker",
+          "bbox_xyxy": [
+            368.0,
+            175.0,
+            428.0,
+            315.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000010_worker_09.png",
+          "mask_area_frac": 0.0086,
+          "centroid_norm": [
+            0.63,
+            0.52
+          ],
+          "depth": {
+            "relative_closeness": 0.2086,
+            "band": "far",
+            "p10": 0.1529,
+            "p90": 0.2745,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 6,
+            "absolute_band": "far"
+          }
+        },
+        {
+          "track_id": "scaffold_05",
+          "label": "scaffold",
+          "bbox_xyxy": [
+            0.0,
+            0.0,
+            202.0,
+            480.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000010_scaffold_05.png",
+          "mask_area_frac": 0.2747,
+          "centroid_norm": [
+            0.14,
+            0.474
+          ],
+          "depth": {
+            "relative_closeness": 0.4526,
+            "band": "mid",
+            "p10": 0.1176,
+            "p90": 0.6039,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 3,
+            "absolute_band": "mid"
+          }
+        },
+        {
+          "track_id": "scaffold_06",
+          "label": "scaffold",
+          "bbox_xyxy": [
+            399.0,
+            0.0,
+            610.0,
+            274.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000010_scaffold_06.png",
+          "mask_area_frac": 0.1268,
+          "centroid_norm": [
+            0.779,
+            0.216
+          ],
+          "depth": {
+            "relative_closeness": 0.2278,
+            "band": "mid",
+            "p10": 0.0902,
+            "p90": 0.3725,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 4,
+            "absolute_band": "far"
+          }
+        },
+        {
+          "track_id": "concrete_block_wall_02",
+          "label": "concrete block wall",
+          "bbox_xyxy": [
+            202.0,
+            278.0,
+            640.0,
+            440.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000010_concrete_block_wall_02.png",
+          "mask_area_frac": 0.1438,
+          "centroid_norm": [
+            0.717,
+            0.805
+          ],
+          "depth": {
+            "relative_closeness": 0.5751,
+            "band": "near",
+            "p10": 0.3569,
+            "p90": 0.8314,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 2,
+            "absolute_band": "mid"
+          }
+        },
+        {
+          "track_id": "guardrail_06",
+          "label": "guardrail",
+          "bbox_xyxy": [
+            241.5,
+            236.0,
+            569.5,
+            276.0
+          ],
+          "mask_path": "runs/vima-hardhat/masks/frame_000010_guardrail_06.png",
+          "mask_area_frac": 0.0029,
+          "centroid_norm": [
+            0.672,
+            0.526
+          ],
+          "depth": {
+            "relative_closeness": 0.21,
+            "band": "far",
+            "p10": 0.1804,
+            "p90": 0.2384,
+            "source": "depth_anything_hf",
+            "rank_closest_in_frame": 5,
+            "absolute_band": "far"
+          }
+        }
+      ],
+      "relations": [
+        "worker_08_near_concrete_block_wall_02",
+        "worker_09_near_concrete_block_wall_02",
+        "worker_08_edge_context_guardrail_06",
+        "worker_09_edge_context_guardrail_06"
+      ],
+      "depth_map_path": "runs/vima-hardhat/depth/frame_000010_depth.png",
+      "depth_order_closest_first": [
+        "worker_08",
+        "concrete_block_wall_02",
+        "scaffold_05",
+        "scaffold_06",
+        "guardrail_06",
+        "worker_09"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="100%" height="100%">
+  <defs>
+    <linearGradient id="ticketGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF5E62" />
+      <stop offset="100%" stop-color="#FF9966" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="2" dy="6" stdDeviation="4" flood-color="#000" flood-opacity="0.25" />
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <!-- Ticket Shape -->
+    <path d="M 20 40 
+             A 10 10 0 0 0 20 60 
+             L 20 120 
+             A 10 10 0 0 0 20 140 
+             L 160 140 
+             A 10 10 0 0 0 160 120 
+             L 160 60 
+             A 10 10 0 0 0 160 40 
+             Z" fill="url(#ticketGrad)" stroke="#FFFFFF" stroke-width="2.5" />
+    
+    <!-- Ticket perforation line -->
+    <line x1="50" y1="45" x2="50" y2="135" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="4 4" opacity="0.8" />
+    
+    <!-- Text and Value -->
+    <text x="105" y="85" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="28" text-anchor="middle" letter-spacing="-0.5">10</text>
+    <text x="105" y="115" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="14" text-anchor="middle" opacity="0.9" letter-spacing="1">TICKETS</text>
+    <text x="35" y="95" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="20" text-anchor="middle" transform="rotate(-90 35 95)" opacity="0.9">VIMA</text>
+  </g>
+</svg>

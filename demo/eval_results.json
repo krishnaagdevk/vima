@@ -1,0 +1,132 @@
+{
+  "model": "mistral-medium-3-5",
+  "memory": "demo\\episodic_memory.json",
+  "frames_dir": "tools\\yolodex\\runs\\vima-hardhat\\frames",
+  "results": [
+    {
+      "id": "masonry_near_wall",
+      "question": "Was there masonry work happening near the concrete block wall?",
+      "frames": [],
+      "expected_evidence": [
+        "episode_001",
+        "episode_007"
+      ],
+      "expected_terms": [
+        "masonry",
+        "concrete block wall",
+        "frame_000001",
+        "frame_000007"
+      ],
+      "raw_answer": "Without the provided hardhat video frames, I cannot determine if there was masonry work happening near the concrete block wall. Please provide the frames for analysis.",
+      "memory_answer": "Yes, masonry work was likely happening near the concrete block wall.\n\n**Evidence:**\n- **episode_001** (0.0\u201310.0s): Workers (*worker_01*, *worker_02*) were near *concrete_block_wall_01* (candidate masonry work; frames: *frame_000001.jpg*, *frame_000002.jpg*).\n- **episode_007** (60.0\u201390.0s): Workers (*worker_06\u201309*) were near *concrete_block_wall_02* (candidate masonry work; frames: *frame_000007.jpg\u2013frame_000010.jpg*).\n\n*Note: These are candidate detections, not confirmed proof.*",
+      "raw_term_score": 0.5,
+      "memory_term_score": 1.0,
+      "retrieved_episodes": [
+        "episode_001",
+        "episode_007",
+        "episode_002",
+        "episode_009"
+      ]
+    },
+    {
+      "id": "scaffold_visible",
+      "question": "Was a scaffold zone visible in the footage?",
+      "frames": [],
+      "expected_evidence": [
+        "episode_003",
+        "episode_008"
+      ],
+      "expected_terms": [
+        "scaffold",
+        "frame"
+      ],
+      "raw_answer": "Without the provided hardhat video frames, I cannot determine if a scaffold zone was visible. Please provide the frames for analysis. If the evidence is uncertain, I will state so.",
+      "memory_answer": "Yes, a scaffold zone was visible in the footage.\n\n**Evidence:**\n- **episode_003** (0.0\u201330.0s): Scaffold structures (*scaffold_01*, *scaffold_02*, *scaffold_03*) visible in frames *frame_000001.jpg* to *frame_000004.jpg* (confidence: 0.785).\n- **episode_008** (60.0\u201390.0s): Scaffold structures (*scaffold_04*, *scaffold_05*, *scaffold_06*) visible in frames *frame_000007.jpg* to *frame_000010.jpg* (confidence: 0.785).",
+      "raw_term_score": 1.0,
+      "memory_term_score": 1.0,
+      "retrieved_episodes": [
+        "episode_003",
+        "episode_008",
+        "episode_004",
+        "episode_005"
+      ]
+    },
+    {
+      "id": "safety_edge_context",
+      "question": "Was there safety edge context near worker activity?",
+      "frames": [],
+      "expected_evidence": [
+        "episode_002",
+        "episode_009"
+      ],
+      "expected_terms": [
+        "guardrail",
+        "open edge",
+        "worker"
+      ],
+      "raw_answer": "Uncertain",
+      "memory_answer": "Yes. Safety edge context (guardrails/open edges) was present near worker activity in:\n\n- **episode_002** (frames: frame_000001.jpg\u2013frame_000005.jpg): Guardrails (guardrail_01\u201304) and open_edge_01 near workers (worker_01\u201305).\n- **episode_009** (frames: frame_000009.jpg\u2013frame_000010.jpg): Guardrails (guardrail_05\u201306) near workers (worker_07\u201309).\n\n*Evidence is direct (not candidate).*",
+      "raw_term_score": 0.0,
+      "memory_term_score": 1.0,
+      "retrieved_episodes": [
+        "episode_002",
+        "episode_009",
+        "episode_001",
+        "episode_007"
+      ]
+    },
+    {
+      "id": "material_staging",
+      "question": "Was material staging visible?",
+      "frames": [],
+      "expected_evidence": [
+        "episode_005",
+        "episode_010"
+      ],
+      "expected_terms": [
+        "material",
+        "staging"
+      ],
+      "raw_answer": "Uncertain.",
+      "memory_answer": "Yes, material staging was visible.\n\n**Evidence:**\n- **episode_005** (10.0\u201330.0s): Material stacks (*material_stack_01, material_stack_02, material_stack_03*) visible in *frame_000002.jpg, frame_000003.jpg, frame_000004.jpg* (confidence: 0.71).\n- **episode_006** (50.0\u201370.0s): Material stacks (*material_stack_04, material_stack_05, material_stack_06*) visible in *frame_000006.jpg, frame_000007.jpg, frame_000008.jpg* (confidence: 0.71).",
+      "raw_term_score": 0.0,
+      "memory_term_score": 1.0,
+      "retrieved_episodes": [
+        "episode_005",
+        "episode_006",
+        "episode_002",
+        "episode_009"
+      ]
+    },
+    {
+      "id": "candidate_not_proof",
+      "question": "Is the masonry claim definitive proof or only a candidate?",
+      "frames": [],
+      "expected_evidence": [
+        "episode_001",
+        "episode_007"
+      ],
+      "expected_terms": [
+        "candidate",
+        "not definitive",
+        "evidence"
+      ],
+      "raw_answer": "The evidence is uncertain.",
+      "memory_answer": "The masonry claim is **only a candidate**, not definitive proof.\n\n**Evidence:**\n- **episode_001** (frames: frame_000001.jpg, frame_000002.jpg) \u2013 \"masonry_work_candidate\" (confidence: 0.875).\n- **episode_007** (frames: frame_000007.jpg\u2013frame_000010.jpg) \u2013 \"masonry_work_candidate\" (confidence: 0.85).\n\nBoth episodes explicitly label the claim as a *candidate*, not confirmed proof.",
+      "raw_term_score": 0.333,
+      "memory_term_score": 1.0,
+      "retrieved_episodes": [
+        "episode_001",
+        "episode_007",
+        "episode_003",
+        "episode_008"
+      ]
+    }
+  ],
+  "summary": {
+    "questions": 5,
+    "raw_avg_term_score": 0.367,
+    "memory_avg_term_score": 1.0,
+    "retrieval_hit_rate": 1.0
+  }
+}

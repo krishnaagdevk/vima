@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="100%" height="100%">
+  <defs>
+    <linearGradient id="confGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF416C" />
+      <stop offset="100%" stop-color="#FF4B2B" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="2" dy="5" stdDeviation="4" flood-color="#000" flood-opacity="0.25" />
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <!-- Circle badge -->
+    <circle cx="90" cy="90" r="70" fill="url(#confGrad)" stroke="#FFFFFF" stroke-width="2.5" />
+    
+    <!-- Confetti elements -->
+    <rect x="50" y="50" width="8" height="15" rx="3" fill="#FFE066" transform="rotate(30 50 50)" />
+    <rect x="120" y="55" width="10" height="10" rx="2" fill="#4dabf7" transform="rotate(15 120 55)" />
+    <rect x="40" y="110" width="12" height="6" rx="2" fill="#69db7c" transform="rotate(-45 40 110)" />
+    <circle cx="130" cy="115" r="5" fill="#da77f2" />
+    <circle cx="90" cy="40" r="4" fill="#FFFFFF" />
+    
+    <!-- Text -->
+    <text x="90" y="85" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="24" text-anchor="middle" letter-spacing="-0.5">99%</text>
+    <text x="90" y="115" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="14" text-anchor="middle" letter-spacing="1">CONF</text>
+  </g>
+</svg>

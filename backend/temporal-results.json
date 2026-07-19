@@ -1,0 +1,136 @@
+{
+  "vima": {
+    "n_frames_examined": 8,
+    "claims": [],
+    "refusals": [
+      {
+        "between_frames": [
+          0,
+          1
+        ],
+        "reason": "No construction site footage provided; frames show cherry blossoms and water."
+      },
+      {
+        "between_frames": [
+          1,
+          2
+        ],
+        "reason": "No construction site footage provided; frames show cherry blossoms and water."
+      },
+      {
+        "between_frames": [
+          2,
+          3
+        ],
+        "reason": "No construction site footage provided; frames show cherry blossoms and water."
+      },
+      {
+        "between_frames": [
+          3,
+          4
+        ],
+        "reason": "No construction site footage provided; frames show cherry blossoms and water."
+      },
+      {
+        "between_frames": [
+          4,
+          5
+        ],
+        "reason": "No construction site footage provided; frames show cherry blossoms and water."
+      },
+      {
+        "between_frames": [
+          5,
+          6
+        ],
+        "reason": "No construction site footage provided; frames show cherry blossoms and water."
+      },
+      {
+        "between_frames": [
+          6,
+          7
+        ],
+        "reason": "No construction site footage provided; frames show cherry blossoms and water."
+      }
+    ],
+    "elapsed_s": 88.9,
+    "model": "nara_mistral",
+    "frame_paths": [
+      "frontend/public/vima-yozakura-frames/frame_001.jpg",
+      "frontend/public/vima-yozakura-frames/frame_003.jpg",
+      "frontend/public/vima-yozakura-frames/frame_006.jpg",
+      "frontend/public/vima-yozakura-frames/frame_009.jpg",
+      "frontend/public/vima-yozakura-frames/frame_012.jpg",
+      "frontend/public/vima-yozakura-frames/frame_015.jpg",
+      "frontend/public/vima-yozakura-frames/frame_018.jpg",
+      "frontend/public/vima-yozakura-frames/frame_021.jpg"
+    ],
+    "frame_meta": [
+      {
+        "category": "P",
+        "confidence": 0.95,
+        "activity": "laying concrete blocks",
+        "finish_reason": "STOP",
+        "timestamp_s": 0.0,
+        "frame": "frame_000.jpg"
+      },
+      {
+        "category": "P",
+        "confidence": 0.95,
+        "activity": "workers installing scaffolding",
+        "finish_reason": "STOP",
+        "timestamp_s": 127.6,
+        "frame": "frame_003.jpg"
+      },
+      {
+        "category": "NC",
+        "confidence": 0.2,
+        "activity": "error/unclassified",
+        "timestamp_s": 255.2,
+        "frame": "frame_006.jpg"
+      },
+      {
+        "category": "P",
+        "confidence": 0.95,
+        "activity": "laying concrete blocks",
+        "finish_reason": "STOP",
+        "timestamp_s": 382.8,
+        "frame": "frame_009.jpg"
+      },
+      {
+        "category": "P",
+        "confidence": 0.95,
+        "activity": "laying concrete blocks",
+        "finish_reason": "STOP",
+        "timestamp_s": 510.4,
+        "frame": "frame_012.jpg"
+      },
+      {
+        "category": "P",
+        "confidence": 0.95,
+        "activity": "laying concrete blocks",
+        "finish_reason": "STOP",
+        "timestamp_s": 638.0,
+        "frame": "frame_015.jpg"
+      },
+      {
+        "category": "P",
+        "confidence": 0.95,
+        "activity": "laying concrete blocks",
+        "finish_reason": "STOP",
+        "timestamp_s": 765.6,
+        "frame": "frame_018.jpg"
+      },
+      {
+        "category": "P",
+        "confidence": 0.95,
+        "activity": "worker laying concrete blocks",
+        "finish_reason": "STOP",
+        "timestamp_s": 893.2,
+        "frame": "frame_021.jpg"
+      }
+    ]
+  },
+  "ts": 1783836439.5358431,
+  "video": "coldpath.mp4"
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="100%" height="100%">
+  <defs>
+    <linearGradient id="payGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00b09b" />
+      <stop offset="100%" stop-color="#96c93d" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="2" dy="5" stdDeviation="4" flood-color="#000" flood-opacity="0.25" />
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <!-- Rounded Rectangle -->
+    <rect x="25" y="45" width="130" height="90" rx="15" fill="url(#payGrad)" stroke="#FFFFFF" stroke-width="2.5" />
+    
+    <!-- Solana glyph representation -->
+    <path d="M 65 65 L 115 65 L 105 77.5 L 55 77.5 Z 
+             M 55 83.5 L 105 83.5 L 115 96 L 65 96 Z" fill="#FFFFFF" opacity="0.85" />
+             
+    <!-- Text -->
+    <text x="90" y="120" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="14" text-anchor="middle" letter-spacing="1">PAYOUT LIVE</text>
+  </g>
+</svg>

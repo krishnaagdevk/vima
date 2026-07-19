@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="100%" height="100%">
+  <defs>
+    <linearGradient id="boltGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE000" />
+      <stop offset="100%" stop-color="#799F0C" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="2" dy="5" stdDeviation="4" flood-color="#000" flood-opacity="0.25" />
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <!-- Shield or Bolt Shape -->
+    <polygon points="90,15 150,45 150,115 90,165 30,115 30,45" fill="url(#boltGrad)" stroke="#FFFFFF" stroke-width="2.5" />
+    
+    <!-- Lightning bolt outline/shape -->
+    <polygon points="90,35 115,75 95,75 105,125 65,80 85,80" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1" />
+    
+    <!-- Text -->
+    <text x="90" y="145" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="14" text-anchor="middle" letter-spacing="1">4X SPEED</text>
+  </g>
+</svg>
